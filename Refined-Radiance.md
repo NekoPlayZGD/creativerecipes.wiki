@@ -1,3 +1,3 @@
 Refined Radiance is an item from Dreams & Desires. It's used to craft various decorational blocks, such as scaffolding and casings, and in the crafting recipes for all creative items.
 
-It's obtained by dropping a Chromatic Compound on top of a powered Beacon block. If a Chromatic Compound is present on top of a Beacon block prior to being powered, powering the Beacon will cause the resulting Refined Radiance to float upwards by 12 blocks.
+It's obtained by dropping a Chromatic Compound on top of a powered Beacon block.
