@@ -1,0 +1,3 @@
+The Creative Fluid Tank is a block from the Create Mod that can store any fluid. Using a fluid bucket of any kind will fill the tank and create an infinite amount of the corresponding fluid. Any outgoing pipes will withdraw infinite fluid, and any incoming pipes will have their contents voided.
+
+It's crafted with 2 Shadow Steel, 2 Refined Radiance, 2 Stargaze Singularity, 2 Overcharge Alloy and a Shimmer Bucket.
