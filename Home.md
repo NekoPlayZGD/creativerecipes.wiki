@@ -1,1 +1,3 @@
 Simple wiki page to showcase each recipe a bit closer. Also includes obtaining methods for all Dreams & Desires materials.
+
+Additional Trivia: Shadow Steel, Refined Radiance, Stargaze Singularity and Overcharge Alloy are all unaffected by gravity. This is what allows Shadow Steel to rise up from the End's Void, Refined Radiance to float upwards on top of a Beacon once powered, Stargaze Singularity to float midair once converted and Overcharge Alloy to float if the depot beneath it is destroyed before obtaining the item.
