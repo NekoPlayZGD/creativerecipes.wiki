@@ -1,1 +1,1 @@
-Simple wiki page to showcase each recipe a bit closer.
+Simple wiki page to showcase each recipe a bit closer. Also includes obtaining methods for all Dreams & Desires materials.
