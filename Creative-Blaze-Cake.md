@@ -1,0 +1,3 @@
+The Creative Blaze Cake is an item that provides Blaze Burners with an infinite source of fuel. Right-clicking a Blaze Burner with the item will cycle between 3 states: Inactive, Heated, and Super-Heated. Both Heated and Super-Heated Blaze Burners fueled by the Creative Blaze Cake will have unlimited burning duration, until the burner is broken or cycled to Inactive again.
+
+It's crafted with 2 Shadow Steel, 2 Refined Radiance, 2 Stargaze Singularity, 2 Overcharge Alloy and a Blaze Cake.
