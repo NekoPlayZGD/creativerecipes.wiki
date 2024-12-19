@@ -1,0 +1,3 @@
+Stargaze Singularity is an item from Dreams & Desires. It's used to craft various decorational blocks, such as scaffolding and casings, and in the crafting recipes for all creative items.
+
+It's obtained by dropping a Fallen Stargaze Singularity from above y=256, between a set time of 16000-19999, the times surrounding midnight. The easiest way to tell when to drop the item is by looking at the moon's position: at midnight, the moon will be centered on the cursor when looking directly upwards.
