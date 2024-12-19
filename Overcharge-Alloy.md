@@ -1,0 +1,3 @@
+Overcharge Alloy is an item from Dreams & Desires. It's used to craft various decorational blocks, such as scaffolding and casings, and in the crafting recipes for all creative items.
+
+It's obtained by placing a Chromatic Compound on a Basin beneath a Tesla Coil and having 10,000,000 Forge Energy (fe) applied to it. This can be achieved by filling a 2x2x2 Accumulator, which can hold 16Mfe, and then connecting it to the Tesla Coil with two Large Connectors and Electrum Wire. Tesla Coils can only intake 2,000 Forge Energy per tick (fe/t), translating to 40.0Kfe per second, which means that a Chromatic Compound takes 4 minutes and 10 seconds to be converted into an Overcharged Alloy.
