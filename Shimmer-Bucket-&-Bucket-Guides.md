@@ -69,6 +69,6 @@ The Sap Bucket is obtained by draining Sap from Stripped Oak, Dark Oak, Spruce o
 The Chromatic Waste Bucket is obtained by draining Chromatic Compound. Each item will produce 250mB of Chromatic Waste, converting the item into Compound Base, which is used to craft Frozen Nugget of Experience and Fallen Stargaze Singularity. Chromatic Waste can then be deposited in a bucket via a Spout.
 
 ### Mass of Experience
-When initially looking in JEI, the Frozen Nugget of Experience (crafting ingredient for Ingot of Experience) looks impossible to achieve, requiring Shimmer to have already been obtained. This is simply JEI not accounting for Freezing Sails, which are a Bulk Processing unit used in tandem with an Encased Fan. Place a Nugget of Experience in front of the Freezing Sail and it will be converted into a Frozen Nugget of Experience.
+When initially looking in JEI, the Frozen Nugget of Experience (crafting ingredient for Ingot of Experience) looks impossible to achieve, requiring Shimmer to have already been obtained. This is simply JEI not accounting for Freezing Sails, as well as the Industrial Fan, a custom fan variant used in Dreams & Desires. Place a Nugget of Experience in front of the Freezing Sail with the Industrial Fan active and it will be converted into a Frozen Nugget of Experience.
 
 Hopefully this guide proves helpful in obtaining the Shimmer Bucket and futureproofing it with use of the Creative Freedoms datapack. Happy crafting!
