@@ -12,3 +12,6 @@
 * [Refined Radiance](https://github.com/NekoPlayZGD/creativerecipes/wiki/Refined-Radiance)
 * [Stargaze Singularity](https://github.com/NekoPlayZGD/creativerecipes/wiki/Stargaze-Singularity)
 * [Overcharge Alloy](https://github.com/NekoPlayZGD/creativerecipes/wiki/Overcharge-Alloy)
+
+### Extra
+* [Shimmer Bucket + Bucket Guides](https://github.com/NekoPlayZGD/creativerecipes/wiki/Shimmer-Bucket---Bucket-Guides)
